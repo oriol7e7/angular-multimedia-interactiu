@@ -4,6 +4,7 @@ import { Contact } from './contact/contact.component';
 import { Gamemodes } from './gamemodes/gamemodes.component';
 import { Information } from './information/information.component';
 import { MultimediaComponent } from './multimedia/multimedia.component';
+import { MultimediaP22Component } from './multimedia-p2-2/multimedia-p2-2.component';
 
 export const routes: Routes = [
   {
@@ -26,5 +27,9 @@ export const routes: Routes = [
   {
     path: 'multimedia',
     component: MultimediaComponent,
+  },
+  {
+    path: 'multimedia-p2-2',
+    component: MultimediaP22Component,
   },
 ];
